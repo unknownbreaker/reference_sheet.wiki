@@ -1,5 +1,3 @@
-<kbd>Alt</kbd>+<kbd>F2</kbd>
-
 ### git
 | ACTION | COMMAND |
 |--------|---------|
@@ -14,7 +12,7 @@
 ### vim
 | ACTION | COMMAND |
 |--------|---------|
-|Replace column of text|<kbd>control</kbd>+<kbd>V</kbd><br>_Select text_<br>`c`<br>_Type your changes_<br>`Esc`|
+|Replace column of text|<kbd>control</kbd>+<kbd>V</kbd><br>_Select text_<br><kbd>C</kbd><br>_Type your changes_<br><kbd>esc</kbd>|
 Insert line above|`O`|
 Insert line below|`o`|
 Go to beginning of line|`^` or `0`|

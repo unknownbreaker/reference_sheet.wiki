@@ -10,3 +10,13 @@ Welcome to the reference_sheet wiki!
 |Stash changes|`git stash`|
 |View list of stashed changes|`git stash list`|
 |Restore stashed change|`git stash apply [the thing from list]`|
+
+| ACTION | COMMAND |
+|--------|---------|
+|Replace column of text|`Ctrl+V`<br>_Select text_<br>`c`<br>_Type your changes_<br>`Esc`|
+Insert line above|`O`|
+Insert line below|`o`|
+Go to beginning of line|`^` or `0`|
+Go to beginning of line and edit|`I`|
+Go to end of line|`$`|
+Go to end of line and edit|`A`|

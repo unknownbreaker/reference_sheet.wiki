@@ -1,3 +1,4 @@
 **Table of Contents**
 
-https://github.com/unknownbreaker/reference_sheet/wiki#git
+[git](https://github.com/unknownbreaker/reference_sheet/wiki#git)
+[vim](

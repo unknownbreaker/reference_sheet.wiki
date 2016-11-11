@@ -1,4 +1,4 @@
-Welcome to the reference_sheet wiki!
+vim/git cheatsheet
 
 ### git
 | ACTION | COMMAND |

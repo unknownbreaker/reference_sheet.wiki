@@ -11,7 +11,7 @@ vim/git cheatsheet
 |View list of stashed changes|`git stash list`|
 |Restore stashed change|`git stash apply [the thing from list]`|
 
-### vim<a name="vim"></a>
+### vim
 | ACTION | COMMAND |
 |--------|---------|
 |Replace column of text|`Ctrl+V`<br>_Select text_<br>`c`<br>_Type your changes_<br>`Esc`|

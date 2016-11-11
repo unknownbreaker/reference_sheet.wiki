@@ -17,5 +17,5 @@ Insert line above|<kbd>shift</kbd>+<kbd>O</kbd>|
 Insert line below|<kbd>O</kbd>|
 Go to beginning of line|<kbd>^</kbd> or <kbd>0</kbd>|
 Go to beginning of line and edit|<kbd>shift</kbd>+<kbd>I</kbd>|
-Go to end of line|`$`|
-Go to end of line and edit|`A`|
+Go to end of line|<kbd>$</kbd>|
+Go to end of line and edit|<kbd>shift</kbd>+<kbd>A</kbd>|

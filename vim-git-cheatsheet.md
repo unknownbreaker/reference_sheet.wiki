@@ -1,5 +1,3 @@
-vim/git cheatsheet
-
 ### git
 | ACTION | COMMAND |
 |--------|---------|

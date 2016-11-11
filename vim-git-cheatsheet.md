@@ -13,9 +13,9 @@
 | ACTION | COMMAND |
 |--------|---------|
 |Replace column of text|<kbd>control</kbd>+<kbd>V</kbd><br>_Select text_<br><kbd>C</kbd><br>_Type your changes_<br><kbd>esc</kbd>|
-Insert line above|`O`|
-Insert line below|`o`|
-Go to beginning of line|`^` or `0`|
-Go to beginning of line and edit|`I`|
+Insert line above|<kbd>shift</kbd>+<kbd>O</kbd>|
+Insert line below|<kbd>O</kbd>|
+Go to beginning of line|<kbd>^</kbd> or <kbd>0</kbd>|
+Go to beginning of line and edit|<kbd>shift</kbd>+<kbd>I</kbd>|
 Go to end of line|`$`|
 Go to end of line and edit|`A`|

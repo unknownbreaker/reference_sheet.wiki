@@ -1,3 +1,5 @@
+<kbd>Alt</kbd>+<kbd>F2</kbd>
+
 ### git
 | ACTION | COMMAND |
 |--------|---------|

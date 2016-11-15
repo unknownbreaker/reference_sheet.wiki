@@ -8,6 +8,7 @@
 |`git stash`|Stash changes|
 |`git stash list`|View list of stashed changes|
 |`git stash apply [the thing from list]`|Restore stashed change|
+|`git stash drop`|Drop top stash|
 
 ### vim
 | COMMAND | ACTION |

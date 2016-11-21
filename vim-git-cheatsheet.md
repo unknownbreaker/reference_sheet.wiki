@@ -24,4 +24,4 @@
 ### terminal
 | COMMAND | ACTION |
 |---|---|
-|lsof -i tcp:9292|list all processes running on port 9292|
+|`lsof -i tcp:9292`|list all processes running on port 9292|

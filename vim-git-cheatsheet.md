@@ -20,3 +20,8 @@
 |<kbd>shift</kbd>+<kbd>I</kbd>|Go to beginning of line and edit|
 |<kbd>$</kbd>|Go to end of line|
 |<kbd>shift</kbd>+<kbd>A</kbd>|Go to end of line and edit|
+
+### terminal
+| COMMAND | ACTION |
+|---|---|
+|lsof -i tcp:9292|list all processes running on port 9292|

@@ -20,6 +20,7 @@
 |<kbd>shift</kbd>+<kbd>I</kbd>|Go to beginning of line and edit|
 |<kbd>$</kbd>|Go to end of line|
 |<kbd>shift</kbd>+<kbd>A</kbd>|Go to end of line and edit|
+|<kbd>D</kbd><kbd>D</kbd><br>_Move cursor to line_<br><kbd>P</kbd> to paste line **after** cursor<br><kbd>shift</kbd>+<kbd>P</kbd> to paste line **before** cursor|Move line of text to different line|
 
 ### terminal
 | COMMAND | ACTION |

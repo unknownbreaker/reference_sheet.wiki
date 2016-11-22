@@ -13,14 +13,14 @@
 ### vim
 | COMMAND | ACTION |
 |--------|---------|
-|<kbd>control</kbd>+<kbd>V</kbd><br>_Select text_<br><kbd>C</kbd><br>_Type your changes_<br><kbd>esc</kbd>|Replace column of text|
+|1. <kbd>control</kbd>+<kbd>V</kbd><br>2. _Select text_<br>3. <kbd>C</kbd><br>4. _Type your changes_<br>5. <kbd>esc</kbd>|Replace column of text|
 |<kbd>shift</kbd>+<kbd>O</kbd>|Insert line above|
 |<kbd>O</kbd>|Insert line below|
 |<kbd>^</kbd> or <kbd>0</kbd>|Go to beginning of line|
 |<kbd>shift</kbd>+<kbd>I</kbd>|Go to beginning of line and edit|
 |<kbd>$</kbd>|Go to end of line|
 |<kbd>shift</kbd>+<kbd>A</kbd>|Go to end of line and edit|
-|<kbd>D</kbd><kbd>D</kbd><br>_Move cursor to line_<br><kbd>P</kbd> to paste line **after** cursor<br><kbd>shift</kbd>+<kbd>P</kbd> to paste line **before** cursor|Move line of text to different line|
+|1.  <kbd>D</kbd><kbd>D</kbd><br>2.  _Move cursor to line_<br>3a. <kbd>P</kbd> to paste line **after** cursor<br>3b. <kbd>shift</kbd>+<kbd>P</kbd> to paste line **before** cursor|Move line of text to different line|
 
 ### terminal
 | COMMAND | ACTION |

@@ -21,6 +21,8 @@
 |<kbd>$</kbd>|Go to end of line|
 |<kbd>shift</kbd>+<kbd>A</kbd>|Go to end of line and edit|
 |1.  <kbd>D</kbd><kbd>D</kbd><br>2.  _Move cursor to line_<br>3a. <kbd>P</kbd> to paste line **after** cursor<br>3b. <kbd>shift</kbd>+<kbd>P</kbd> to paste line **before** cursor|Move line of text to different line|
+|`cs"'`|`"Hello world!"` to `'Hello world!'`|
+|`cs'<q>`|`'Hello world!'` to `<q>Hello world!</q>`|
 
 ### terminal
 | COMMAND | ACTION |

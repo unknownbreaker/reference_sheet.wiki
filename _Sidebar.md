@@ -5,3 +5,4 @@
 - [terminal] (https://github.com/unknownbreaker/reference_sheet/wiki/Cheatsheet/#terminal)
 
 **Useful pages**
+- [vim](https://github.com/unknownbreaker/reference_sheet/wiki/Useful-pages#vim)

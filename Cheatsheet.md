@@ -26,6 +26,16 @@
 |`ds"`|`"Hello world!"` to `Hello world!`|
 |1. Put cursor on `Hello`<br>2. `ysiw]` (iw is a text object)|`Hello world!` to `[Hello] world!`|
 
+### sublime
+|COMMAND|ACTION|
+|---|---|
+|<kbd>shift</kbd>+<kbd>command</kbd>+<kbd>space</kbd>|Select between *brackets*|
+|<kbd>shift</kbd>+<kbd>command</kbd>+<kbd>K</kbd>|Select to open/closing tags|
+|<kbd>control</kbd>+<kbd>D</kbd>|Select between tags|
+|<kbd>control</kbd>+<kbd>shift</kbd>+<kbd>W</kbd>|Wrap line/selection with tag|
+
+
+
 ### terminal
 | COMMAND | ACTION |
 |---|---|

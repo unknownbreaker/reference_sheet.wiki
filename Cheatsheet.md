@@ -21,11 +21,20 @@
 |<kbd>$</kbd>|Go to end of line|
 |<kbd>shift</kbd>+<kbd>A</kbd>|Go to end of line and edit|
 |1.  <kbd>D</kbd><kbd>D</kbd><br>2.  _Move cursor to line_<br>3a. <kbd>P</kbd> to paste line **after** cursor<br>3b. <kbd>shift</kbd>+<kbd>P</kbd> to paste line **before** cursor|Move line of text to different line|
-|---|---|
+|surround.vim||
 |`cs"'`|`"Hello world!"` to `'Hello world!'`|
 |`cs'<q>`|`'Hello world!'` to `<q>Hello world!</q>`|
 |`ds"`|`"Hello world!"` to `Hello world!`|
 |1. Put cursor on `Hello`<br>2. `ysiw]` (iw is a text object)|`Hello world!` to `[Hello] world!`|
+|NERDTree||
+|`:help NERDTreeMappings`|Show all keyboard mappings|
+|<kbd>T</kbd>|Open the selected file in a new tab|
+|<kbd>I</kbd>|Open the selected file in a horizontal split window|
+|<kbd>S</kbd>|Open the selected file in a vertical split window|
+|<kbd>shift</kbd>+<kbd>I</kbd>|Toggle hidden files|
+|<kbd>m</kbd>|Show the NERD Tree menu|
+|<kbd>shift</kbd>+<kbd>R</kbd>|Refresh the tree, useful if files change outside of Vim|
+|<kbd>?</kbd>|Toggle NERD Tree's quick help|
 
 ### sublime
 |COMMAND|ACTION|

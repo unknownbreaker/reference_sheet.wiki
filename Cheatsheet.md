@@ -9,6 +9,8 @@
 |`git stash list`|View list of stashed changes|
 |`git stash apply [the thing from list]`|Restore stashed change|
 |`git stash drop`|Drop top stash|
+|`git ls-files --stage`|Show staged submodules in index|
+|`git rm --cached [repo]`|Unstage the repo from the index|
 
 ### vim
 | COMMAND | ACTION |

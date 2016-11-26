@@ -9,6 +9,9 @@
 |`git stash list`|View list of stashed changes|
 |`git stash apply [the thing from list]`|Restore stashed change|
 |`git stash drop`|Drop top stash|
+|`git submodule add [url_to_repo] [repo]`|Add repo as submodule within a repo|
+|`git submodule init`|Initialize existing submodules in repo|
+|`git submodule update`|Downloads submodule repos|
 |`git ls-files --stage`|Show staged submodules in index|
 |`git rm --cached [repo]`|Unstage the repo from the index|
 

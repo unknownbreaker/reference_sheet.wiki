@@ -38,6 +38,8 @@
 |<kbd>M</kbd>|Show the NERD Tree menu|
 |<kbd>shift</kbd>+<kbd>R</kbd>|Refresh the tree, useful if files change outside of Vim|
 |<kbd>?</kbd>|Toggle NERD Tree's quick help|
+|<kbd>G</kbd><kbd>T</kbd>|Next tab (NERDTree)|
+|<kbd>G</kbd><kbd>shift</kbd>+<kbd>T</kbd>|Previous tab (NERDTree)|
 
 ### sublime
 |COMMAND|ACTION|

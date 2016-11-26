@@ -23,7 +23,7 @@
 |1.  <kbd>D</kbd><kbd>D</kbd><br>2.  _Move cursor to line_<br>3a. <kbd>P</kbd> to paste line **after** cursor<br>3b. <kbd>shift</kbd>+<kbd>P</kbd> to paste line **before** cursor|Move line of text to different line|
 |surround.vim||
 |<kbd>C</kbd><kbd>S</kbd>`"``'`|`"Hello world!"` to `'Hello world!'`|
-|`cs'<q>`|`'Hello world!'` to `<q>Hello world!</q>`|
+|`cs'<q>`<kbd>C</kbd><kbd>S</kbd>`'``<q>`|`'Hello world!'` to `<q>Hello world!</q>`|
 |`ds"`|`"Hello world!"` to `Hello world!`|
 |1. Put cursor on `Hello`<br>2. `ysiw]` (iw is a text object)|`Hello world!` to `[Hello] world!`|
 |NERDTree||

@@ -5,6 +5,7 @@
 |`git branch -m [new name]`|Rename current branch|
 |`git remote prune origin`|Prune branches|
 |`git rebase -i master`|Squash commits|
+|`git reset --patch [filename]`|Unstage hunks from file|
 |`git stash`|Stash changes|
 |`git stash list`|View list of stashed changes|
 |`git stash apply [the thing from list]`|Restore stashed change|

@@ -15,6 +15,7 @@
 |`git submodule update`|Downloads submodule repos|
 |`git ls-files --stage`|Show staged submodules in index|
 |`git rm --cached [repo]`|Unstage the repo from the index|
+|`git commit --amend`|Change commit message|
 
 ### vim
 | COMMAND | ACTION |

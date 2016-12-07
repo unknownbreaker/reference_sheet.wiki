@@ -7,3 +7,4 @@
 
 [**Useful pages**](https://github.com/unknownbreaker/reference_sheet/wiki/Useful-pages)
 - [vim](https://github.com/unknownbreaker/reference_sheet/wiki/Useful-pages#vim)
+- [wine](https://github.com/unknownbreaker/reference_sheet/wiki/Wine)

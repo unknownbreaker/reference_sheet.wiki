@@ -1,8 +1,9 @@
 ## Specs
-Hardware
+```
 Version: HDHR3-US
 Model: hdhomerun3_atsc
 OSX software: hdhomerun_mac_20130328.dmg
+```
 
 ## Setup
 ### OSX instructions

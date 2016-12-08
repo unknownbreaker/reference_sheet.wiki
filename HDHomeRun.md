@@ -13,7 +13,7 @@ OSX software: hdhomerun_mac_20130328.dmg
 ### Command line instructions
 Go into the package contents: 
 ```
-cd cd /Volumes/HDHomeRun\ Utilities/HDHomeRun\ Utilities.mpkg/Contents/Packages/hdhomerunconfig.pkg/Contents/Resources
+cd /Volumes/HDHomeRun\ Utilities/HDHomeRun\ Utilities.mpkg/Contents/Packages/hdhomerunconfig.pkg/Contents/Resources
 ```
 
 Run the following:

@@ -7,7 +7,8 @@ OSX software: hdhomerun_mac_20130328.dmg
 ## Setup
 ### OSX instructions
 1. Download and open the DMG file.
-2. Run the package file to install on OSX. (The install will ultimately fail)
+2. Run the package file to install on OSX.
+  - Installation will say it did not complete, but the OSX software should successfully install.
 
 ### Command line instructions
 Go into the package contents: 

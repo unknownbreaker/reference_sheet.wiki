@@ -6,8 +6,8 @@ OSX software: hdhomerun_mac_20130328.dmg
 
 ## Setup
 ### OSX instructions
-Download and mount the DMG file.
-Run the package file to install on Mac. (The install will fail)
+1. Download and open the DMG file.
+2. Run the package file to install on OSX. (The install will ultimately fail)
 
 ### Command line instructions
 Go into the package contents: 
@@ -15,7 +15,7 @@ Go into the package contents:
 /Volumes/HDHomeRun Utilities/HDHomeRun Utilities.mpkg/Contents/Packages/hdhomerunconfig.pkg/Contents/Resources
 ```
 
-Running:
+Run the following:
 ```ruby
 $ hdhomerun_config discover
 # Should return the device and IP.
@@ -35,3 +35,7 @@ upgrading firmware...
 rebooting...
 upgrade complete - now running firmware 20130328
 ```
+
+## Use
+1. In OSX, run `hdhomerun_config_gui`.
+2. Beginning scanning for channels.

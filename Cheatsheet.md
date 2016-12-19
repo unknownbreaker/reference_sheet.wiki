@@ -16,6 +16,8 @@
 |`git ls-files --stage`|Show staged submodules in index|
 |`git rm --cached [repo]`|Unstage the repo from the index|
 |`git commit --amend`|Change commit message|
+|`git show-ref --tags`|Show all tags/refs|
+|`git ls-remote --tags`|Show all tags/refs on remote|
 
 ### vim
 | COMMAND | ACTION |

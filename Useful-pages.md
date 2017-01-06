@@ -6,3 +6,8 @@
 |plugins|http://vimawesome.com/|
 |back up settings|http://vimcasts.org/episodes/synchronizing-plugins-with-git-submodules-and-pathogen/|
 |s vs. c commands|http://jeetworks.org/a-tale-of-two-vim-commands-s-and-c/|
+
+### git
+|action|link|
+|---|---|
+|global ignore|https://help.github.com/articles/ignoring-files/#create-a-global-gitignore|

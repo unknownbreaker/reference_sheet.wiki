@@ -18,6 +18,8 @@
 |`git commit --amend`|Change commit message|
 |`git show-ref --tags`|Show all tags/refs|
 |`git ls-remote --tags`|Show all tags/refs on remote|
+|`git tag -a [deployment date and version]`|Create tag, eg. 20170118v1|
+|`git push origin --tags`|Push tags to GitHub repo|
 
 ### vim
 | SHORTCUT | ACTION |

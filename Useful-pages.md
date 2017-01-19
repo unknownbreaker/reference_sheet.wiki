@@ -11,3 +11,8 @@
 |action|link|
 |---|---|
 |global ignore|https://help.github.com/articles/ignoring-files/#create-a-global-gitignore|
+
+### terminal
+|action|link|
+|---|---|
+|useful commands and workflows|https://www.blockloop.io/mastering-bash-and-terminal|

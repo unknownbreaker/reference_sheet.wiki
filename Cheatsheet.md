@@ -20,7 +20,7 @@
 |`git ls-remote --tags`|Show all tags/refs on remote|
 
 ### vim
-| COMMAND | ACTION |
+| SHORTCUT | ACTION |
 |--------|---------|
 |1. <kbd>control</kbd>+<kbd>V</kbd><br>2. _Select text_<br>3. <kbd>C</kbd><br>4. _Type your changes_<br>5. <kbd>esc</kbd>|Replace column of text|
 |<kbd>shift</kbd>+<kbd>O</kbd>|Insert line above|
@@ -46,7 +46,7 @@
 |<kbd>G</kbd><kbd>shift</kbd>+<kbd>T</kbd>|Previous tab (NERDTree)|
 
 ### sublime
-|COMMAND|ACTION|
+|SHORTCUT|ACTION|
 |---|---|
 |<kbd>shift</kbd>+<kbd>command</kbd>+<kbd>space</kbd>|Select between *brackets*|
 |<kbd>shift</kbd>+<kbd>command</kbd>+<kbd>K</kbd>|Select to open/closing tags|
@@ -61,7 +61,7 @@
 |`lsof -i tcp:9292`|list all processes running on port 9292|
 |`mkdir -p ~/.vim/autoload ~/.vim/bundle && \`<br>`curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim`|download pathogen|
 
-|SHORTCUTS|ACTION|
+|SHORTCUT|ACTION|
 |---|---|
 |`Control + W`|Deletes the word immediately before the cursor|
 |`Alt + D`|Deletes character immediately after the cursor|

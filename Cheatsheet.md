@@ -60,3 +60,14 @@
 |---|---|
 |`lsof -i tcp:9292`|list all processes running on port 9292|
 |`mkdir -p ~/.vim/autoload ~/.vim/bundle && \`<br>`curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim`|download pathogen|
+
+|SHORTCUTS|ACTION|
+|---|---|
+|`Control + W`|Deletes the word immediately before the cursor|
+|`Alt + D`|Deletes character immediately after the cursor|
+|`Control + A`|Moves cursor to the beginning of the line|
+|`Control + E`|Moves cursor to the end of the line|
+|`Control + U`|Clears the entirety of the line before the cursor|
+|`Control + K`|Clears the line that appears after the cursor|
+|`Command + K`<br>or<br>`Control + L`|Clears the entire Terminal screen|
+

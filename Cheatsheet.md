@@ -25,6 +25,8 @@
 | SHORTCUT | ACTION |
 |--------|---------|
 |1. <kbd>control</kbd>+<kbd>V</kbd><br>2. _Select text_<br>3. <kbd>C</kbd><br>4. _Type your changes_<br>5. <kbd>esc</kbd>|Replace column of text|
+|<kbd>U</kbd>|Undo|
+|<kbd>ctrl</kbd>+<kbd>R</kbd>|Redo|
 |<kbd>shift</kbd>+<kbd>O</kbd>|Insert line above|
 |<kbd>O</kbd>|Insert line below|
 |<kbd>^</kbd> or <kbd>0</kbd>|Go to beginning of line|

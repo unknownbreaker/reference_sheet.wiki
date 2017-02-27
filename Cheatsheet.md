@@ -1,7 +1,7 @@
 ### git
 | COMMAND | ACTION |
 |--------|---------|
-|`git push origin HEAD`|Push the current branch to same name on remote|
+|`git push origin HEAD`|Push current branch to same name on remote|
 |`git branch -m [old name] [new name]`|Rename any branch|
 |`git branch -m [new name]`|Rename current branch|
 |`git remote prune origin`|Prune branches|

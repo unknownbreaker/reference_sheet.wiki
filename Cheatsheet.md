@@ -10,7 +10,7 @@
 |`git reset --patch [filename]`|Unstage hunks from file|
 |`git stash`|Stash changes|
 |`git stash list`|View list of stashed changes|
-|`git stash apply [the thing from list]`|Restore stashed change|
+|`git stash apply [thing from list]`|Restore stashed change|
 |`git stash drop`|Drop top stash|
 |`git submodule add [url_to_repo] [repo]`|Add repo as submodule within a repo|
 |`git submodule init`|Initialize existing submodules in repo|

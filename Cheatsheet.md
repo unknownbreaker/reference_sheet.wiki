@@ -6,6 +6,7 @@
 |`git branch -m [new name]`|Rename current branch|
 |`git remote prune origin`|Prune branches|
 |`git rebase -i master`|Squash commits|
+|`git rebase -p --onto [SHA]^ [SHA]`|Delete commit. Same SHA for both placeholders.|
 |`git reset --patch [filename]`|Unstage hunks from file|
 |`git stash`|Stash changes|
 |`git stash list`|View list of stashed changes|

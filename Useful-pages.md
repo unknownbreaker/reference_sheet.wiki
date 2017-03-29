@@ -11,6 +11,7 @@
 |action|link|
 |---|---|
 |global ignore|https://help.github.com/articles/ignoring-files/#create-a-global-gitignore|
+|offending key in knownhosts|http://www.thegeekstuff.com/2010/04/how-to-fix-offending-key-in-sshknown_hosts-file|
 
 ### terminal
 |action|link|

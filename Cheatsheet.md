@@ -7,6 +7,7 @@
 |`git remote prune origin`|Prune branches|
 |`git rebase -i master`|Squash commits|
 |`git rebase -p --onto [SHA]^ [SHA]`|Delete commit|
+|`git cherry-pick [SHA of commit to cherry-pick]`|Cherry pick commit into current branch|
 |`git reset --patch [filename]`|Unstage hunks from file|
 |`git stash`|Stash changes|
 |`git stash list`|View list of stashed changes|

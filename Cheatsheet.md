@@ -23,6 +23,8 @@
 |`git ls-remote --tags`|Show all tags/refs on remote|
 |`git tag -a [deploy date and version]`|Create tag, eg. 20170118v1|
 |`git push origin --tags`|Push tags to GitHub repo|
+|`git tag -d 12345`|Delete local tag|
+|`git push origin :refs/tags/12345`|Delete remote tag|
 
 ### vim
 | SHORTCUT | ACTION |

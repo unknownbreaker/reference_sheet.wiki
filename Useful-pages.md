@@ -12,6 +12,7 @@
 |---|---|
 |global ignore|https://help.github.com/articles/ignoring-files/#create-a-global-gitignore|
 |offending key in knownhosts|http://www.thegeekstuff.com/2010/04/how-to-fix-offending-key-in-sshknown_hosts-file|
+|reset vs checkout|https://git-scm.com/blog/2011/07/11/reset.html|
 
 ### terminal
 |action|link|

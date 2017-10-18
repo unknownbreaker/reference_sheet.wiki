@@ -8,7 +8,9 @@
 |`git rebase -i master`|Squash commits|
 |`git rebase -p --onto [SHA]^ [SHA]`|Delete commit|
 |`git cherry-pick [SHA of commit to cherry-pick]`|Cherry pick commit into current branch|
-|`git reset --patch [filename]`|Unstage hunks from file|
+|`git reset -p [filename]`|Unstage hunks from file|
+|`git checkout -- [filename]`|Clears unstaged changes from file|
+|`git clean -df`|Clears all unstaged directories and files| 
 |`git stash`|Stash changes|
 |`git stash list`|View list of stashed changes|
 |`git stash apply [thing from list]`|Restore stashed change|

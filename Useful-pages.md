@@ -2,7 +2,6 @@
 |issue|link|
 |---|---|
 |solarized messed up|http://blog.likewise.org/2012/04/how-to-set-up-solarized-color-scheme/|
-| |http://blog.likewise.org/2012/04/how-to-set-up-solarized-color-scheme/|
 |plugins|http://vimawesome.com/|
 |back up settings|http://vimcasts.org/episodes/synchronizing-plugins-with-git-submodules-and-pathogen/|
 |s vs. c commands|http://jeetworks.org/a-tale-of-two-vim-commands-s-and-c/|

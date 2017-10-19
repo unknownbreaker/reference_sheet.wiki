@@ -5,6 +5,7 @@
 |plugins|http://vimawesome.com/|
 |back up settings|http://vimcasts.org/episodes/synchronizing-plugins-with-git-submodules-and-pathogen/|
 |s vs. c commands|http://jeetworks.org/a-tale-of-two-vim-commands-s-and-c/|
+|improved fuzzy search|https://blog.mikecordell.com/2015/01/27/better-fuzzy-search-with-ctrl-p-in-vim.html<br>https://github.com/ctrlpvim/ctrlp.vim<br>https://github.com/ggreer/the_silver_searcher<br>https://github.com/burke/matcher<br>https://robots.thoughtbot.com/faster-grepping-in-vim|
 
 ### git
 |action|link|

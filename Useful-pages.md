@@ -18,3 +18,8 @@
 |action|link|
 |---|---|
 |useful commands and workflows|https://www.blockloop.io/mastering-bash-and-terminal|
+
+### GitLab
+|action|link|
+|---|---|
+|Merge branch not visible|https://gitlab.com/gitlab-org/gitlab-ce/issues/28866|

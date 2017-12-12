@@ -28,7 +28,7 @@
 |`git tag -d 12345`|Delete local tag|
 |`git push origin :refs/tags/12345`|Delete remote tag|
 |`git diff master..[branch]`|View all code differences from master|
-|`git diff --name-status master..[branch]|View all files different from master|
+|`git diff --name-status master..[branch]`|View all files different from master|
 
 ### vim
 | SHORTCUT | ACTION |

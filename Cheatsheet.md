@@ -8,6 +8,7 @@
 |`git rebase -i master`|Squash commits|
 |`git rebase -p --onto [SHA]^ [SHA]`|Delete commit|
 |`git cherry-pick [SHA of commit to cherry-pick]`|Cherry pick commit into current branch|
+|`git reset --soft HEAD^`|Uncommit the last commit|
 |`git reset -p [filename]`|Unstage hunks from file|
 |`git checkout -- [filename]`<br>`git checkout [path/to/filename]`|Clear unstaged changes from file|
 |`git clean -df`|Clear all unstaged directories and files| 

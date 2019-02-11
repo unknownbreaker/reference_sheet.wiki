@@ -76,6 +76,8 @@
 |`mkdir -p ~/.vim/autoload ~/.vim/bundle && \`<br>`curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim`|download pathogen|
 |`rm -rf directoryname`|Delete directory and all its contents|
 |`mv **/*.zip /path/to/single/target/directory`|Move file type to another directory|
+|`kill %[JOB_ID]`|Kill job based on number|
+|`fg %[JOB_ID]`|Bring job to foreground based on number|
 
 |SHORTCUT|ACTION|
 |---|---|
